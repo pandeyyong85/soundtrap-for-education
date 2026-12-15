@@ -71,3 +71,4 @@ Co-teachers have edit access to projects but cannot rename or delete folders cre
 Soundtrap is a trademark of Spotify AB. This Windows distribution page references the Soundtrap For Education service, which is operated by its owner. Version numbers and release dates shown here are provided for reference and may differ slightly from the live service.
 
 <!-- m:17ab73c879 -->
+
